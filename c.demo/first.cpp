@@ -1,0 +1,228 @@
+/*
+#include<iostream>
+using namespace std;
+int main(){
+    cout<<"tayyab"<<"\n";
+   cout<<"\n";
+    cout<<"helo";
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    cout<<4+3;//output 7
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    x=6;
+    cout<<x+9;//otput 15
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int x,y;
+    x=6;
+    y=6;
+    cout<<x+y;//output 12
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int c=8;
+    cout<<c;
+    c=10;
+    cout<<c;
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int x=6;
+    x++;
+    cout<<x;//output 7
+    x--;
+    cout<<x;//output 6
+    ++x;
+    cout<<x;//output 7
+    --x;
+    cout<<x;//output 6
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int x=8;
+    cout<<x++ + 2;//output 10
+    cout<<++x + 2;//output 7
+}
+
+//area of a circle
+#include<iostream>
+using namespace std;
+int main(){
+    float r=1.2;
+    //float y=3.142*r*r;
+    cout<<"area of circle is:";
+    cout<<3.142*r*r;
+   // cout<<y;//both have same output
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int $=6;//$ can be a variable
+    cout<<$;
+}
+
+
+//FOR taking input
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter number"
+    cin>>x;
+    cout<<"x=";
+    cout<<x;
+}
+
+#include<iostream>
+using namespace std;
+int main(){ 
+    int x;
+    cout<<"enter x:";
+    cin>>x;
+    int y;
+    cout<<"enter y";
+    cin>>y;
+    cout<<x+y;
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int x=2;
+    int y=8;
+    cout<<x%y;//output is 2 bcz in c++ id demoniatori is small then numenator then small value become answer
+
+}
+//TYPE CASTING
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cin>>x;
+    cout<<(float)x/2;
+}
+TAKING INPUT CHARACTER
+#include<iostream>
+using namespace std;
+int main(){
+    char ch;
+    cin>>ch;
+    cout<<"char is="<<ch;
+}
+
+//IF/ELSE 
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter x";
+    cin>>x;
+   // int y;
+    //cout<<"enter y";
+    //cin>>y;
+    if(x%2==0){
+        cout<<"x is even";
+    }
+    else{
+        cout<<"x is not even";
+    }
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter x";
+    cin>>x;
+    if(x>99 && x<1000){
+        cout<<"x is three digit number ";
+    }
+    else{
+        cout<<"x is not a three digit number";
+    }
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter x to check wheter it is divisible or not";
+    cin>>x;
+    if(x%5==0 && x%3==0){
+        cout<<"it is divisible by 5&3";
+    }
+    else{
+        cout<<"it is not divisible";
+    }
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int age1=45;
+    int age2=105;
+    int age3=88;
+    if(age1>age2){
+        if(age1>age3){
+            cout<<"age1 is greater";
+        }
+        else{
+            cout<<"age 3 i largest";
+        }
+    }
+    else{
+        cout<<"age2 is gratest";
+    }
+}
+
+//TERNARY OPERATOE
+//CONDITION ?IF TRUE:IF FALSE
+#include<iostream>
+using namespace std;
+int main(){
+    int n;
+    cout<<"enter number";
+    cin>>n;
+    (n%2==0)?cout<<"true":cout<<"false";
+}
+
+LOOPS IN C++
+
+#include<iostream>
+using namespace std;
+int main(){
+    int i=0;
+    int n=100;
+    for(i=0;i<n;i++){
+        cout<<i<<" ";
+    }
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int i;
+    int n=19;
+    for(i=1;i<=10;i++){
+            cout<<i*n<<" ";
+    }
+}
+*/                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
