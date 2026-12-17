@@ -224,8 +224,7 @@ int main(){
     for(i=1;i<=10;i++){
             cout<<i*n<<" ";
     }
-}
-*/                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
+}                                                  .                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
 #include<iostream>
 using namespace std;
 int main(){
@@ -238,3 +237,112 @@ int main(){
     }
     cout<<fact;
 }
+
+#include<iostream>
+using namespace std;
+int main(){
+    int n;
+    cout<<"enter n";
+    cin>>n;
+    int i;
+    bool flag=true;
+    for(i=2;i<=n/2;i++){
+        if(n%i==0){
+            flag=false;
+            break;
+        }
+    }
+    if(flag==true){
+        cout<<"number is prime";
+    }
+    else{
+        cout<<"number is composite";
+    }
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int n;
+    cout<<"enter digit";
+    cin>>n;
+    int i;
+    int count=0;
+    while(n>0){
+        n=n/10;
+        count++;
+    }
+    cout<<count;
+}
+#include<iostream>
+using namespace std;
+int main(){
+    int n;
+    cout<<"enter digit";
+    cin>>n;
+    int digit;
+    int product=1;
+    int i=0;
+    while(n>0){
+        digit=n%10;
+        product*=digit;
+        n=n/10;
+    }
+    cout<<product;
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int n;
+    cin>>n;
+    int r=0;
+    int digit;
+    while(n!=0){
+        digit=n%10;
+        r=r*10;
+        r+=digit;
+        n=n/10;
+    }
+    cout<<r;
+}
+
+#include<iostream>
+using namespace std;
+int main(){
+    int i=65;
+    while(i<=90){
+        cout<<i<<" "<<(char)i<<" ";
+        i++;
+    }
+}
+
+//FUNCTIONS & POINTERS 
+#include<iostream>
+using namespace std;
+int fact(int x);
+
+int main(){
+    int n,r,a,b,c;
+    cout<<"enter n";
+    cin>>n;
+    cout<<"enter r";
+    cin>>r;
+    a=fact(n);
+    b=fact(r);
+    c=fact(n-r);
+    cout<<a/(b*c);
+
+}
+int fact(int x){
+    int i;
+    int fact=1;
+    for(i=1;i<=x;i++){
+        fact=fact*i;
+    }
+    return fact;
+}
+*/
+#include<iostream>
+using namespace std;
+int fact(int x);
