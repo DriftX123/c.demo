@@ -342,7 +342,83 @@ int fact(int x){
     }
     return fact;
 }
-*/
+
 #include<iostream>
 using namespace std;
-int fact(int x);
+void swap(int*a,int *b){
+    int temp=*a;
+    *a=*b;
+    *b=temp;
+}
+int main(){
+    int a,b;
+    cout<<"enter a";
+    cin>>a;
+    cout<<"enter b";
+    cin>>b;
+    swap(&a,&b);
+    cout<<"a="<<a;
+    cout<<"b="<<b;
+}
+
+#include<iostream>
+using namespace std;
+int sum(int n){
+    int s=0;
+    for(int i=1;i<=n;i++){
+        s=s+i;
+    }
+    return s;
+}
+int main(){
+    cout<<sum(5)<<endl;
+
+}
+
+#include<iostream>
+using namespace std;
+int fact(int n){
+    int f=1;
+    for(int i=1;i<=n;i++){
+        f=f*i;
+    }
+    return f;
+}
+int fact1(int n,int r){
+    return fact(n)/(fact(r)*fact(n-r));
+}
+
+
+int main(){
+    int n=8;
+    int r=2;
+    cout<<"answer is="<<fact1(n,r)<<endl; 
+}
+
+#include<iostream>
+using namespace std;
+void prime(int n){
+    int result =1;
+    for(int i=2;i<n;i++){
+        if(n%i==0){
+            result=1;
+        }
+        else{
+            result=0;
+        }
+    }
+    if(result==1){
+        cout<<"prime";
+    }
+    else{
+        cout<<"not prime";
+    }
+}
+int main(){
+    int n;
+    cout<<"enter number";
+    cin>>n;
+    prime(n);
+
+}
+*/
