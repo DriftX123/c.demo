@@ -421,4 +421,120 @@ int main(){
     prime(n);
 
 }
+
+#include<iostream>
+using namespace std;
+bool prime(int d){
+    if(d<2){
+        return false;
+    }
+    else{
+        for(int i=2;i<d;i++){
+            if(d%i==0){
+                return false;
+            }
+        }
+        return true;
+    }
+}
+void digits(int n){
+    while(n>0){
+        int digit=n%10;
+        if(prime(digit)){
+            cout<<"prime numbers are in a given digit is="<<digit<<" ";
+        }
+        n=n/10;
+    }
+}
+
+
+int main(){
+    int n;
+    cout<<"enter number";
+    cin>>n;
+    digits(n);
+    return 0;
+}
+
+#include<iostream>
+using namespace std;
+void fib(int n){
+    int next;
+    int a=0;
+    int b=1;
+    for(int i=1;i<=n;i++){
+        cout<<a<<" ";
+        next=a+b;
+        a=b;
+        b=next;
+    }
+}
+int main(){
+    int n;
+    cin>>n;
+    fib(n);
+    return 0;
+}
+
+#include<iostream>
+using namespace std;
+int dectobinary(int decimal){
+    int ans=0;
+    int pow=1;
+    int reminder;
+    while(decimal>0){
+        reminder=decimal%2;
+        decimal=decimal/2;
+        ans+=(reminder*pow);
+        pow=pow*10;
+    }
+return ans;
+}
+int main(){
+    cout<<dectobinary(50);
+    return 0;
+}
+
+#include<iostream>
+using namespace std;
+int dectobinary(int binary){
+    int reminder;
+    int ans=0;
+    int pow=1;
+    while(binary>0){
+        reminder=binary%10;
+        ans+=reminder*pow;
+        binary=binary/10;
+        pow=pow*2;
+    }
+    return ans;
+}
+int main(){
+    cout<<dectobinary(101);
+    return 0;
+}
 */
+//ARRAY:
+#include<iostream>
+using namespace std;
+int main(){
+    int marks[4]={3,6,10,67};
+    int smallest=INT32_MAX;
+    for(int i=0;i<4;i++){
+        if(marks[i]<smallest){
+            smallest=marks[i];
+        }
+    }
+    cout<<"smallest number is="<<smallest<<endl;
+}
+#include<iostream>
+using namespace std;
+int main(){
+    int marks[6]={1,2,3,4,5,7};
+    int largest=INT32_MIN;
+    for(int i=0;i<6;i++){
+        largest=max(marks[i],largest);
+    }
+    cout<<"largest number is="<<largest<<endl;
+    
+}
