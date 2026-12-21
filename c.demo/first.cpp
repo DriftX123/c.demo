@@ -513,7 +513,7 @@ int main(){
     cout<<dectobinary(101);
     return 0;
 }
-*/
+
 //ARRAY:
 #include<iostream>
 using namespace std;
@@ -527,6 +527,7 @@ int main(){
     }
     cout<<"smallest number is="<<smallest<<endl;
 }
+
 #include<iostream>
 using namespace std;
 int main(){
@@ -538,3 +539,157 @@ int main(){
     cout<<"largest number is="<<largest<<endl;
     
 }
+
+#include<iostream>
+using namespace std;
+int main(){
+    int marks[6]={1,2,3,4,5,7};
+    int index=1;
+    int largest=INT32_MIN;
+    for(int i=0;i<6;i++){
+        largest=max(marks[i],largest);
+        index=i;
+    }
+    cout<<"largest number is="<<largest<<endl;
+    cout<<"largest number i found at index="<<index<<endl;
+
+}
+
+
+
+
+//LINEAR SEARCH ALOGOITHMS;
+#include<iostream>
+using namespace std;
+int search(int arr[],int n){
+    int target=8;
+    int index=0;
+    for(int i=0;i<7;i++){
+        if(arr[i]==target){
+            index=i;
+        }
+    }
+    cout<<"found at index ="<<index;
+
+}
+int main(){
+    int arr[7];
+    for(int i=0;i<7;i++){
+        cin>>arr[i];
+    }
+    search(arr,7);
+}
+
+//REVERSE AN ARRAY
+#include<iostream>
+using namespace std;
+int reverse(int arr[],int n){
+    for(int i=n-1;i>=0;i--){
+        cout<<arr[i];
+    }
+}
+int main(){
+    int arr[3]={1,2,3};
+    reverse(arr,3);
+
+}
+
+//REVERSE ARRAY WITH TWO POINTER APPROCH
+#include<iostream>
+using namespace std;
+int reverse(int arr[],int n){
+    int start=0;
+    int end=n-1;
+    while (start<end){
+        swap(arr[start],arr[end]);
+        start++;
+        end--;
+    }
+}
+int main(){
+    int arr[3]={1,2,3};
+    reverse(arr,3);
+    for(int i=0;i<3;i++){
+        cout<<arr[i]<<" ";
+    }
+}
+
+#include<iostream>
+using namespace std;
+int sum_pro(int arr[],int n){
+    int sum=0;
+    for(int i=0;i<n;i++){
+        sum=sum+arr[i];
+    }
+    cout<<"sum of an array is:"<<sum;
+    int product=1;
+    for(int i=0;i<n;i++){
+        product*=arr[i];
+    }
+    cout<<"product of an array is "<<endl;
+    return product;
+}
+
+int main(){
+    int arr[5];
+    cout<<"enter 4 elemt in an array";
+    for(int i=0;i<5;i++){
+        cin>>arr[i];
+    }
+    cout<<sum_pro(arr,5);
+}
+
+
+//UNIQUE VALUES ARRAY:
+#include<iostream>
+using namespace std;
+void unique(int arr[],int n){
+    for(int i=0;i<n;i++){
+        int count=0;
+        for(int j=0;j<n;j++){
+            if(arr[i]==arr[j]){
+                count++;
+            }
+        }
+        if(count==1){
+            cout<<"unique number are "<<arr[i]<<" ";
+        }
+    }
+}
+int main(){
+    int arr[5];
+    cout<<"enter 4 elemt in an array";
+    for(int i=0;i<5;i++){
+        cin>>arr[i];
+    }
+    unique(arr,5);
+
+}
+
+//INTERSECTION BETWEEN TWO NUMBER
+#include<iostream>
+using namespace std;
+void inter(int arr1[],int arr2[],int n1,int n2){
+    for(int i=0;i<n1;i++){
+        for(int j=0;j<n2;j++){
+            if(arr1[i]==arr2[j]){
+                cout<<arr1[i]<<" ";
+            }
+        }
+    }
+}
+
+int main(){
+    int arr1[5];
+    int arr2[5];
+    for(int i=0;i<5;i++){
+        cout<<"enter elements in arr1"<<endl;
+        cin>>arr1[i];
+    }
+    for(int j=0;j<5;j++){
+        cout<<"enter elements in arr2"<<endl;
+        cin>>arr2[j];
+    }
+    inter(arr1,arr2,5,5);
+}
+*/
