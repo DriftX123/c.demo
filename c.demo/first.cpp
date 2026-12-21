@@ -693,3 +693,33 @@ int main(){
     inter(arr1,arr2,5,5);
 }
 */
+#include<iostream>
+using namespace std;
+void swap(int arr[],int n){
+    int maxindex=0;
+    int minindex=0;
+    for(int i=0;i<n;i++){
+        if(arr[i]>arr[maxindex]){
+            maxindex=i;
+        }
+        if(arr[i]<arr[minindex]){
+            minindex=1;
+        }
+    }
+    //swappint;
+    int temp=arr[maxindex];
+    arr[maxindex]=arr[minindex];
+    arr[minindex]=temp;
+    //updated array 
+    for(int i=0;i<n;i++){
+        cout<<arr[i];
+    }
+}
+int main(){
+    int arr[5];
+    cout<<"enter 4 elemt in an array";
+    for(int i=0;i<5;i++){
+        cin>>arr[i];
+    }
+    swap(arr,5);
+}
